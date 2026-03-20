@@ -1,0 +1,40 @@
+{
+  "name": "go-chatbot",
+  "version": "1.0.0",
+  "description": "ChatBot based on Golang",
+  "main": "index.jsx",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "example",
+    "package",
+    "node"
+  ],
+  "author": "Dodit Widihantoro <didsoft@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://example.com/my-node-app#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/repo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/repo/issues"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  },
+  "engines": {
+  },
+  "private": true
+
+}

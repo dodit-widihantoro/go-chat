@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>GO-CHATBOT</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/bootstrap.min.css'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/fontawesome.min.css'>    
+    <link rel='stylesheet' type='text/css' media='screen' href='css/css2.css'>    
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+    <script src='js/libs/bootstrap.bundle.min.js'></script>    
+    <script src='js/libs/vue.global.prod.min.js'></script>
+    <script src='js/libs/vue-router.global.prod.js'></script>
+    <script src='js/components/cHeader.js'></script>
+    <script src='js/components/cMenu.js'></script>
+    <script src='js/forms/fKeyValue.js'></script>
+    <script src='js/pages/pHome.js'></script>
+    <script src='js/pages/pAbout.js'></script>
+    <script src='js/main.js'></script>
+</head>
+<body id="app">
+    <!-- sidebar -->
+     <div class="sidebar">
+        <nav class="nav flex-column">
+            <a class="nav-link" href="#">
+                <span class="material-symbols-outlined">empty_dashboard</span>
+                <span class="description">Dashboard</span>
+            </a>
+            <a class="nav-link" href="#">
+                <span class="material-symbols-outlined">file_download</span>
+                <span class="description">Post</span>
+            </a>
+            <a class="nav-link" href="#">
+                <span class="material-symbols-outlined">face</span>
+                <span class="description">Notifications</span>
+            </a>
+            <!-- menu with dropdown -->
+            <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#submenu" area-expanded="false" aria-controls="submenu">
+                <span class="icon">
+                    <i class="bi bi-seam"></i>
+                </span>
+                <span class="description">Projects</span>
+            </a>
+        </nav>
+     </div>
+    <div class="content">
+<c-header></c-header>
+        <div>
+            <c-menu></c-menu>
+        </div>
+        <div>
+            <router-view></router-view>
+        </div>
+    </div>
+</body>
+</html>
